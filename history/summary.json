@@ -13,7 +13,7 @@
     "time": 1340,
     "timeDay": 1113,
     "timeWeek": 1049,
-    "timeMonth": 1201,
+    "timeMonth": 1200,
     "timeYear": 1340,
     "dailyMinutesDown": {
       "2026-11-13": 4,
@@ -54,7 +54,7 @@
     "time": 749,
     "timeDay": 590,
     "timeWeek": 620,
-    "timeMonth": 700,
+    "timeMonth": 699,
     "timeYear": 749,
     "dailyMinutesDown": {
       "2026-11-13": 3
@@ -110,7 +110,7 @@
     "time": 810,
     "timeDay": 804,
     "timeWeek": 780,
-    "timeMonth": 803,
+    "timeMonth": 802,
     "timeYear": 810,
     "dailyMinutesDown": {}
   },
